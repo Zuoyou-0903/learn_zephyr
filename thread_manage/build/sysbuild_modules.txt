@@ -1,0 +1,1 @@
+"mcuboot":"/home/tars/Zephyr/zephyr_project/bootloader/mcuboot":"/home/tars/Zephyr/zephyr_project/bootloader/mcuboot/boot/zephyr/sysbuild"

@@ -1,0 +1,26 @@
+Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+Compiler: /home/tars/Co.work/protocol_modification/zephyr_sdk/zephyr-sdk-0.16.0/xtensa-espressif_esp32s3_zephyr-elf/bin/xtensa-espressif_esp32s3_zephyr-elf-gcc 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+/home/tars/Co.work/protocol_modification/zephyr_sdk/zephyr-sdk-0.16.0/xtensa-espressif_esp32s3_zephyr-elf/bin/../lib/gcc/xtensa-espressif_esp32s3_zephyr-elf/12.2.0/../../../../xtensa-espressif_esp32s3_zephyr-elf/bin/ld: cannot find _vectors.o: 没有那个文件或目录
+/home/tars/Co.work/protocol_modification/zephyr_sdk/zephyr-sdk-0.16.0/xtensa-espressif_esp32s3_zephyr-elf/bin/../lib/gcc/xtensa-espressif_esp32s3_zephyr-elf/12.2.0/../../../../xtensa-espressif_esp32s3_zephyr-elf/bin/ld: cannot find -lhandlers-sim: 没有那个文件或目录
+/home/tars/Co.work/protocol_modification/zephyr_sdk/zephyr-sdk-0.16.0/xtensa-espressif_esp32s3_zephyr-elf/bin/../lib/gcc/xtensa-espressif_esp32s3_zephyr-elf/12.2.0/../../../../xtensa-espressif_esp32s3_zephyr-elf/bin/ld: cannot find -lhal: 没有那个文件或目录
+collect2: error: ld returned 1 exit status
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /home/tars/Co.work/protocol_modification/zephyr_sdk/zephyr-sdk-0.16.0/xtensa-espressif_esp32s3_zephyr-elf/bin/xtensa-espressif_esp32s3_zephyr-elf-g++ 
+Build flags: 
+Id flags:  
+
+The output was:
+1
+/home/tars/Co.work/protocol_modification/zephyr_sdk/zephyr-sdk-0.16.0/xtensa-espressif_esp32s3_zephyr-elf/bin/../lib/gcc/xtensa-espressif_esp32s3_zephyr-elf/12.2.0/../../../../xtensa-espressif_esp32s3_zephyr-elf/bin/ld: cannot find _vectors.o: 没有那个文件或目录
+/home/tars/Co.work/protocol_modification/zephyr_sdk/zephyr-sdk-0.16.0/xtensa-espressif_esp32s3_zephyr-elf/bin/../lib/gcc/xtensa-espressif_esp32s3_zephyr-elf/12.2.0/../../../../xtensa-espressif_esp32s3_zephyr-elf/bin/ld: cannot find -lhandlers-sim: 没有那个文件或目录
+/home/tars/Co.work/protocol_modification/zephyr_sdk/zephyr-sdk-0.16.0/xtensa-espressif_esp32s3_zephyr-elf/bin/../lib/gcc/xtensa-espressif_esp32s3_zephyr-elf/12.2.0/../../../../xtensa-espressif_esp32s3_zephyr-elf/bin/ld: cannot find -lhal: 没有那个文件或目录
+collect2: error: ld returned 1 exit status
+
+

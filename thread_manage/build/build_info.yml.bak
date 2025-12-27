@@ -1,0 +1,4 @@
+west:
+  command: /home/tars/Zephyr/zephyr_project/.venv/bin/west build -b esp32s3_devkitc/esp32s3/procpu
+  topdir: /home/tars/Zephyr/zephyr_project
+  version: 1.5.99
