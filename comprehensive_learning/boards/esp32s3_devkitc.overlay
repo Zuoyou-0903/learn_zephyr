@@ -1,36 +1,15 @@
-#include <zephyr/dt-bindings/led/led.h>
-#include <zephyr/dt-bindings/pinctrl/esp-pinctrl-common.h>
-#include <dt-bindings/pinctrl/esp32s3-pinctrl.h>
-#include <zephyr/dt-bindings/pinctrl/esp32s3-gpio-sigmap.h>
-
-/ {
-    chosen {
-        zephyr,led-strip = &ws2812;
-    };
-};
-
 &pinctrl {
-    i2s0_ws2812b: i2s0_ws2812b {
+    ws2812b_mosi_only: spi2_mosi_only {
         group1 {
-            pinmux = <I2S0_O_SD_GPIO48>;
+            /* ESP32-S3: 让 SPI2 的 MOSI 输出到 GPIO48 */
+            pinmux = <SPIM2_MOSI_GPIO48>;
         };
     };
 };
 
-&i2s0 {
+&spi2 {
     status = "okay";
-    pinctrl-0 = <&i2s0_ws2812b>;
+    pinctrl-0 = <&ws2812b_mosi_only>;
     pinctrl-names = "default";
-
-    ws2812: ws2812@0 {
-        compatible = "worldsemi,ws2812-i2s";
-        reg = <0>;
-        chain-length = <1>;
-        color-mapping = <LED_COLOR_ID_GREEN LED_COLOR_ID_RED LED_COLOR_ID_BLUE>; /* 常GRB */
-    };
-};
-
-&dma {
-    status = "okay";
 };
 
